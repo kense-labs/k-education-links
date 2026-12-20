@@ -1,10 +1,10 @@
 # 有限域契约验证
 
-- 实现提交 `f9bc5cf3cf94ec041e34d2b30859a885901283e2`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `f49389417882953604e23770acf2bda8549ed8ce`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为文档站交叉引用目标校验器，将全部出链目标 ID 与已注册页面/锚点集合核对并精确报告断链数量。
 - [独立判据及枚举](model.k) 生成 16 个观察值，期望为真的有 6 个，为假的有 10 个。
 - 输入边界为全有效链接、单个/多个悬空断链与空目标表共 16 组交叉引用校验。
-- 契约文件 SHA-256 为 `24cf72a798e08922371331017111bddb9b30bf334dac443c9e307c8c604d6ea4`。
+- 契约文件 SHA-256 为 `ac0bab0df51a0d64dc762b97e5bffcad79a7c8cb1ddbe8b53e9cd5b098e3578c`。
 
 ## 结果
 
@@ -21,7 +21,7 @@ TLC 穷举前 N−1 和全部 N 个观察值。每个编号由 K 测试程序的
 
 ## 反例
 
-在临时副本把 `        if !core::has_target(targets, t_len, links[i]) { broken += 1; }` 改为 `        if links[i] <= 0 { broken += 1; }` 后，第 2 号观察值出现反例。预期 0，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
+在临时副本把 `        if !education_links_core::has_target(targets, t_len, links[i]) { broken += 1; }` 改为 `        if links[i] <= 0 { broken += 1; }` 后，第 2 号观察值出现反例。预期 0，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
 
 ## 复核
 

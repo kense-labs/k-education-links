@@ -1,6 +1,6 @@
 # k-education-links
 
-K1973 · 交叉引用校验 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1973 · 交叉引用校验 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 文档站交叉引用目标校验器，将全部出链目标 ID 与已注册页面/锚点集合核对并精确报告断链数量。
 
@@ -11,7 +11,7 @@ K1973 · 交叉引用校验 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import education_links;`：
 
 ```sh
-k add kense-labs/k-education-links --version "^0.1.0"
+k add kense-labs/k-education-links --version "^0.1.1"
 k lock
 k audit
 ```
