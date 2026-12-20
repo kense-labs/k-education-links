@@ -11,5 +11,10 @@ fn main() {
     let rb = education_links::verify_links(tgts[..], 3, bad_l[..], 2);
     assert(!rb.ok && rb.rc == 2 && rb.broken_links == 1);
     assert(education_links::links_diagnostic(rb.rc) == "broken_cross_reference_links");
+
+    let e1 = education_links::verify_links(tgts[..], 0, good[..], 2);
+    assert(!e1.ok && e1.rc == 1);
+    assert(education_links::links_diagnostic(0) == "ok");
+    assert(education_links::links_diagnostic(1) == "empty_target_registry");
     print("E2E OK");
 }
