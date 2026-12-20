@@ -1,0 +1,8 @@
+{
+  "scope": "文档站交叉引用目标校验器，将全部出链目标 ID 与已注册页面/锚点集合核对并精确报告断链数量。",
+  "domain": "全有效链接、单个/多个悬空断链与空目标表共 16 组交叉引用校验。",
+  "mutant": [
+    "        if !core::has_target(targets, t_len, links[i]) { broken += 1; }",
+    "        if links[i] <= 0 { broken += 1; }"
+  ]
+}
