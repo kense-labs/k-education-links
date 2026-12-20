@@ -1,7 +1,7 @@
 namespace education_links;
 
 import std;
-import .internal.core;
+import .internal.education_links_core;
 
 struct LinkReport {
     ok:            bool = false,
@@ -22,7 +22,7 @@ fn verify_links(targets: const i64[:], t_len: i64, links: const i64[:], l_len: i
     }
     var broken: i64 = 0;
     for i in 0..l_len {
-        if !core::has_target(targets, t_len, links[i]) { broken += 1; }
+        if !education_links_core::has_target(targets, t_len, links[i]) { broken += 1; }
     }
     if broken > 0 {
         return LinkReport { ok: false, rc: 2, checked_links: l_len, broken_links: broken };
